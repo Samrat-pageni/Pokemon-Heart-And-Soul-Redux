@@ -2,14 +2,36 @@
 
 All notable updates to **Pokémon Heart & Soul Redux** and **Pokémon Access for mGBA (`NVDA_Access`)** are listed here.
 
+## \[v2.0.0\] - 2026-12-31
+
+### ROM Updates (`Pokemon_HeartAndSoul_Redux.bps`)
+
+* **Added DexNav: with complete nvda accessibility:
+Unlocked after getting the pokedex and visiting prof. Elm's lab.
+for Updated Saves:** Players updating an existing save file who already have the Pokédex can now visit **Professor Elm** in New Bark Town Lab to receive the **DexNav** upgrade automatically.
+* **Qual Tool Kit — Infinite Repel & Time Changer:** Added an **Infinite Repel** toggle (`ON`/`OFF`) and a **Time Changer** (Morning `7:00 AM`, Day `12:00 PM`, Evening `6:30 PM`, Night `9:00 PM`) to the Qual Tool Kit Key Item.
+* ** Added the delta starter trio from Pokémon Insurgence, Delta Charizard: Dragon/ghost type,  Delta Venusaur: fairy/psychic type, Delta Blastoise: Dark/Fighting type. All can be redeemed using Mystery Gift codes.
+* **Mystery Gift Code System:** Added 27 redeemable Mystery Gift codes through the Pokémon Center Master NPC (including Wonder Pokémon, Shiny Legends, Cap Pikachus, Delta Starters with their Mega Stones, Partner Eevee, and item packs), with every Mystery Gift Pokémon guaranteed at least 3 perfect IVs.
+* **Menu Sound Effects Across All 7 Soundfonts:** Fixed menu navigation sound effects getting muted when switching the Music Player to soundfonts other than Modern Studio HD or HGSS.
+* **Dynamic Music Track-Change Pitch Fix:** Fixed the brief pitch spike that occurred when changing music tracks while playing with both **Dynamic Music** and fast-forward enabled, while keeping performance smooth with zero extra lag.
+* **Patch Compatibility:** Rebuilt and verified `Pokemon_HeartAndSoul_Redux_v1.2.bps` against a clean **Pokémon Emerald (USA, Europe)** ROM for full compatibility with RomPatcher.js, Flips, and mGBA.
+* ** Added a wider variety of Pokémons spanning gen 1 to 9 in the 6 v 6 random battel. And also added a 6 v 6 random battel with Dynamax Enabled.
+
+### NVDA Accessibility (`NVDA_Access`)
+
+* **New Bark Town & Johto Map Name Fixes:** Fixed exiting New Bark Town buildings (including your house) announcing the wrong area, and corrected Johto map names including Safari Zone Gate, Mahogany Town, and Blackthorn City.
+* **DexNav Accessibility & Creeping Hints:** Added full DexNav screen-reader support, pathfinding (`P`) to detected DexNav Pokémon, and spoken reminders to **hold `A` to creep** (and `B` + `A` if Auto-Run is enabled) when closing within 2–3 tiles.
+* **Party Menu & Summary Fixes:** Fixed Party Menu cancel behavior, Summary screen Move 1 announcements, and brief Level 0 display flashes.
+* **Expanded Puzzle & Minigame Support:** Added guidance across 6 Gym puzzles, all 5 Ice Path floors, Ilex Forest Farfetch'd chasing, and Game Corner Slot Machine accessibility with Sonic Cry audio puzzle cues.
+
 ## \[v1.1.1\] - 2026-12-28
 
 ### ROM Updates (`Pokemon_HeartAndSoul_Redux.bps`)
 
+* **Choose Any Gen 1–9 Starter:** You can now choose your starting Pokémon from any of the 27 starters across Generations 1 through 9.
 * **All Pokémon Legends: Z-A Mega Stones:** Added all Mega Stones from Pokémon Legends: Z-A.
 * **Audio Ducking & Independent Volume Controls:** Added **Audio Ducking** options along with separate `BGM VOLUME` and `SFX VOLUME` sliders (10% steps from `100%` down to `10%` and `OFF`) in the Options -> `SOUND` tab.
-* **Audio Crackling Fix:** Fixed audio crackling across screen transitions, battles, and menus. *(Note: you may still experience subtle crackles or glitches when playing with Dynamic Music enabled during fast-forward.)*
-* **Patch Compatibility:** Rebuilt `Pokemon_HeartAndSoul_Redux.bps` for full compatibility with RomPatcher.js, Flips, and mGBA (`Target CRC32: 3AA46891`).
+* **Audio Crackling Fix:** Fixed audio crackling across screen transitions, battles, and menus.
 
 ### NVDA Accessibility (`NVDA_Access`)
 
@@ -38,9 +60,8 @@ All notable updates to **Pokémon Heart & Soul Redux** and **Pokémon Access for
 
 * **Level 50 Glitch Fix:** Fixed the level 50 bug.
 * **Move Relearner Fix:** Fixed the Pokémon Center Master Move Relearner service.
-* **Dynamic Music Toggle:** Fixed and cleaned up the dynamic music toggle.
-* **Team Plasma Battle Music:** Remastered the Team Plasma battle theme for cleaner playback.
-* **Patch Compatibility:** Rebuilt `Pokemon_HeartAndSoul_Redux.bps` using `SourceRead` and `TargetRead` actions only (zero `SourceCopy` / `TargetCopy`) for full compatibility with RomPatcher.js, Flips, and mGBA (`Target CRC32: D618F259`).
+* **Dynamic Music Toggle:** Added a Dynamic Music toggle to the game so speeding up keeps music playing at normal pitch and speed.
+* **Audio Engine Overhaul:** Reengineered the audio engine for cleaner, higher-quality playback.
 
 ## \[v1.0\] - Initial Public Release
 
